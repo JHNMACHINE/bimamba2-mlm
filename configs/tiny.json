@@ -1,0 +1,1 @@
+{"dim": 128, "n_layers": 4, "d_state": 32, "head_dim": 32, "expand": 2, "conv_kernel": 4, "chunk": 64, "max_seq_len": 256}

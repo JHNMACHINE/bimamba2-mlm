@@ -1,0 +1,8 @@
+# The scripts this repository may be started with, their parameters and the
+# values a run starts from. `model` lists the parameters that change the model
+# itself: a run cannot continue from a checkpoint with one of them changed.
+#
+# The default is a short run of the 2.1B model on one node of 8 GPUs under
+# torchrun; `tiny` runs the same architecture on a CPU in a minute.
+[scripts]
+train = { path = "train.py", model = ["config", "seq"], params = { config = "configs/2b.json", steps = 400, batch = 1, accum = 2, lr = 3e-4, warmup = 40, eval-every = 100, checkpoint-every = 50, checkpoint-blocks = true } }
